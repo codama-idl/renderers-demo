@@ -1,5 +1,11 @@
 # @codama/renderers-demo
 
+## 2.0.0-rc.1
+
+### Patch Changes
+
+- [#147](https://github.com/codama-idl/renderers-demo/pull/147) [`28d73e6`](https://github.com/codama-idl/renderers-demo/commit/28d73e6daf7fe4ba5421cc3786f08443ac7653ed) Thanks [@lorisleiva](https://github.com/lorisleiva)! - Update the Codama dependencies.
+
 ## 2.0.0-rc.0
 
 ### Major Changes
